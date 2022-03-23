@@ -37,3 +37,4 @@ http://127.0.0.1:8888/lab?token={YOUR_TOKEN}
 > YOUR_TOKEN is generated and it is different in each execution of the command
 
 
+please continue to "[Inside-of-the-Jupyter](https://github.com/databloom-ai/blossom-container/wiki/03---Inside-of-the-Jupyter)" page.
