@@ -38,7 +38,7 @@ http://127.0.0.1:8888/lab?token={YOUR_TOKEN}
 
 # Download files as you required
 
-The Notebook already comes with several example plans. To run them, please download the next files and place them in the files folder:
+The Notebook already comes with several example plans. To run them, please download the next files and place them in the folder named "files":
 
 * To run k-means download US Census as "files/census.txt":
 [US Census Income](https://archive.ics.uci.edu/ml/datasets/census+income)
@@ -53,7 +53,8 @@ docker pull ghcr.io/databloom-ai/tpch-docker:main
 # Generate the files in target folder
 docker run -it  -v "$(pwd)":/data ghcr.io/databloom-ai/tpch-docker:main -h
 ```
-In "[/databloom-ai/TPCH-Docker](https://github.com/databloom-ai/TPCH-Docker)" is more information of the parameters to generate the data.
+In "[/databloom-ai/TPCH-Docker](https://github.com/databloom-ai/TPCH-Docker)" is more information about the parameters to generate the data.
 Then, Install Postgres and migrate the generated data to the Database.
+Remember to update the example plan setting configuration.setProperty("wayang.postgres.jdbc.url", YOUR_JDBC_CONNECTION) regarding to your database.
 
 please continue to "[Inside-of-the-Jupyter](https://github.com/databloom-ai/blossom-container/wiki/03---Inside-of-the-Jupyter)" page.
