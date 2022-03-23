@@ -36,5 +36,24 @@ http://127.0.0.1:8888/lab?token={YOUR_TOKEN}
 
 > YOUR_TOKEN is generated and it is different in each execution of the command
 
+# Download files as you required
+
+The Notebook already comes with several example plans. To run them, please download the next files and place them in the files folder:
+
+* To run k-means download US Census as "files/census.txt":
+[US Census Income](https://archive.ics.uci.edu/ml/datasets/census+income)
+
+* To run SGD download HIGGS Dataset as "files/HIGGS.csv":
+[HIGGS Dataset](https://archive.ics.uci.edu/ml/datasets/HIGGS)
+
+* To run TPCH Hybrid Query 3 perform the next commands:
+```bash
+# Pull the image to generate the data
+docker pull ghcr.io/databloom-ai/tpch-docker:main
+# Generate the files in target folder
+docker run -it  -v "$(pwd)":/data ghcr.io/databloom-ai/tpch-docker:main -h
+```
+In "[/databloom-ai/TPCH-Docker](https://github.com/databloom-ai/TPCH-Docker)" is more information of the parameters to generate the data.
+Then, Install Postgres and migrate the generated data to the Database.
 
 please continue to "[Inside-of-the-Jupyter](https://github.com/databloom-ai/blossom-container/wiki/03---Inside-of-the-Jupyter)" page.
