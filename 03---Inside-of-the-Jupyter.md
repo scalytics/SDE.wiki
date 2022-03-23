@@ -1,12 +1,12 @@
-After you access in the link created by the `docker run` command you will see the following image
+After you access in the link created by `docker run` command you will see the following folders
 
 ![Folders](https://user-images.githubusercontent.com/24259784/159735041-cbb61d00-0ab0-45dc-988a-dcf1019c789a.png)
  
-The hello world example shows the basic element that you will need to interact with the dependencies
+The hello world example shows the basic elements that will be needed to interact with the dependencies
 
 ## Importing dependencies
 
-The import dependencies could by done by
+The import of dependencies could be done by
 
 ```bash
 %mavenRepo apache-snapshots https://repository.apache.org/content/repositories/snapshots
@@ -26,7 +26,7 @@ or
 </dependency>
 ```
 
-As Blossom team we recommend the `loadFromPOM` approach.
+As Blossom team we recommend to use the `loadFromPOM` approach.
 
 ## Writing your code
 
