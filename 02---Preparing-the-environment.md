@@ -45,7 +45,9 @@ The Notebook already comes with several example plans. To run them, please downl
 
 * To run SGD download HIGGS Dataset as "files/HIGGS.csv": 
 
-* [HIGGS Dataset](https://archive.ics.uci.edu/ml/datasets/HIGGS)
+
+
+[HIGGS Dataset](https://archive.ics.uci.edu/ml/datasets/HIGGS)
 
 * To run TPCH Hybrid Query 3 perform the next commands:
 ```bash
