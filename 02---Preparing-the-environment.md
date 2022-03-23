@@ -28,7 +28,7 @@ Then in your terminal you will get an output similar to
      or http://127.0.0.1:8888/lab?token=cb9756f220f065422fed5bcb8f7cb32523b5b8beaa28fba1
 ```
 
-Then you need access in your browser using the url in the logs 
+To access Jupyter Studio copy the URL as shown: 
 
 ```txt
 http://127.0.0.1:8888/lab?token={YOUR_TOKEN}
