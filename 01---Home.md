@@ -8,4 +8,4 @@ The generated environment contains:
 
 Any question or suggestion will be welcome and addressed by our development team. Please, fill them in Github Issues Section.
 
-To begin with, please continue to "Preparing the environment" page.
+To begin with, please continue to "[Preparing the environment](https://github.com/databloom-ai/blossom-container/wiki/02---Preparing-the-environment)" page.
