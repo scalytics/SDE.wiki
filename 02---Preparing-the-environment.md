@@ -51,7 +51,7 @@ docker pull ghcr.io/databloom-ai/tpch-docker:main
 # Generate the files in target folder
 docker run -it  -v "$(pwd)":/data ghcr.io/databloom-ai/tpch-docker:main -h
 ```
-> More information in "[/databloom-ai/TPCH-Docker](https://github.com/databloom-ai/TPCH-Docker)" about aditional parameters to generate the data.
+> More information in "[/databloom-ai/TPCH-Docker](https://github.com/databloom-ai/TPCH-Docker)" about additional parameters to generate the data.
 
 * Then, Install Postgres and migrate the generated data to the database.
 * Remember to update the example plan setting configuration.setProperty("wayang.postgres.jdbc.url", YOUR_JDBC_CONNECTION) regarding to your database.
