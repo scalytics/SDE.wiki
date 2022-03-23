@@ -1,1 +1,11 @@
-Welcome to the blossom-container wiki!
+## Welcome to the Blossom Container
+
+This tool provides a Jupyter Notebook, with an interactive development environment to try your first Blossom pipelines.
+
+The generated environment contains:
+* All required dependencies to run Blossom & Wayang.
+* Libraries that permit the creation of Blossom Execution Plans to freely explore the capabilities of this platform.
+
+Any question or suggestion will be welcome and addressed by our development team. Please, fill them in Github Issues Section.
+
+To begin with, please continue to "Preparing the environment" page.
