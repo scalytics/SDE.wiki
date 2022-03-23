@@ -10,7 +10,7 @@ docker pull ghcr.io/databloom-ai/bde:main
 As soon as the image pull is done you can start BDE with ```docker run```:
 
 ```bash
-docker run -p 8888:8888 -v ${HOME}/.ivy2:/home/jovyan/.ivy2 -v ${PWD}:/home/jovyan/data ghcr.io/databloom-ai/bde:main
+docker run -p 8888:8888 -v ${HOME}/.ivy2:/home/jovyan/.ivy2 -v ${PWD}:/home/jovyan/files ghcr.io/databloom-ai/bde:main
 ```
 
 Then in your terminal you will get an output similar to 
@@ -57,4 +57,4 @@ docker run -it  -v "$(pwd)":/data ghcr.io/databloom-ai/tpch-docker:main -h
 * Then, Install Postgres and migrate the generated data to the database.
 * Remember to update the example plan setting configuration.setProperty("wayang.postgres.jdbc.url", YOUR_JDBC_CONNECTION) regarding to your database.
 
-please continue to "[Working with Jupyter Studio](https://github.com/databloom-ai/BDE/wiki/03---Working-with-Jupyter-Studio)" page.
+please continue to "[Working with Jupyter Studio](https://github.com/databloom-ai/BDE/wiki/03---Inside-of-the-Jupyter)" page.
