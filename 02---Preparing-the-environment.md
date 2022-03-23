@@ -1,13 +1,12 @@
 # Pulling the Image 
-In order to get the Blossom-container image you need to pull it using the following command
+In order to get the BDE running you need to pull the container by using the following command
 
 ```bash
 docker pull ghcr.io/databloom-ai/bde:main
 ```
 
 # Running the Image
-
-After it you need to run it using the command
+After downloading just run the container using the command:
 
 ```bash
 docker run -p 8888:8888 -v ${HOME}/.ivy2:/home/jovyan/.ivy2 ghcr.io/databloom-ai/bde:main
