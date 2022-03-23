@@ -39,7 +39,7 @@ http://127.0.0.1:8888/lab?token={YOUR_TOKEN}
 
 # Download files as you required
 
-The Notebook already comes with several example plans. To run them, please download the next files and place them in the folder named "files":
+The Notebook already comes with several example plans. To run them, please download the next files and place them in the folder named "files", it is your current folder `pwd`:
 
 * To run k-means download US Census as "files/census.txt": [US Census Income](https://archive.ics.uci.edu/ml/datasets/census+income)
 
