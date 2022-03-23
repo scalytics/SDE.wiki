@@ -1,5 +1,5 @@
 # Pulling the Image 
-In order to get the Blossom-container image you need to pull it using the following command
+To develop or test with BDE, you need first to download the container image using ```docker pull```:
 
 ```bash
 docker pull ghcr.io/databloom-ai/bde:main
