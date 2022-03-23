@@ -1,6 +1,5 @@
 After you access in the link created by `docker run` command you will see the following folders
-
-![Folders](https://user-images.githubusercontent.com/24259784/159735041-cbb61d00-0ab0-45dc-988a-dcf1019c789a.png)
+![Folders](https://user-images.githubusercontent.com/24259784/159766221-fb16e667-ccb1-408a-8bb0-1f94114c4dde.png)
  
 The hello world example shows the basic elements that will be needed to interact with the dependencies
 
