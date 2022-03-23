@@ -29,6 +29,7 @@ Then in your terminal you will get an output similar to
 ```
 
 To access Jupyter Studio copy the URL as shown: 
+   
 
 ```txt
 http://127.0.0.1:8888/lab?token={YOUR_TOKEN}
