@@ -1,12 +1,13 @@
 # Pulling the Image 
-In order to get the BDE running you need to pull the container by using the following command
+In order to get the Blossom-container image you need to pull it using the following command
 
 ```bash
 docker pull ghcr.io/databloom-ai/bde:main
 ```
 
 # Running the Image
-After downloading just run the container using the command:
+
+After it you need to run it using the command
 
 ```bash
 docker run -p 8888:8888 -v ${HOME}/.ivy2:/home/jovyan/.ivy2 ghcr.io/databloom-ai/bde:main
@@ -49,8 +50,9 @@ The Notebook already comes with several example plans. To run them, please downl
 docker pull ghcr.io/databloom-ai/tpch-docker:main
 # Generate the files in target folder
 docker run -it  -v "$(pwd)":/data ghcr.io/databloom-ai/tpch-docker:main -h
+
+## More information in "[/databloom-ai/TPCH-Docker](https://github.com/databloom-ai/TPCH-Docker)" about aditional parameters to generate the data.
 ```
-* In "[/databloom-ai/TPCH-Docker](https://github.com/databloom-ai/TPCH-Docker)" is more information about the parameters to generate the data.
 * Then, Install Postgres and migrate the generated data to the Database.
 * Remember to update the example plan setting configuration.setProperty("wayang.postgres.jdbc.url", YOUR_JDBC_CONNECTION) regarding to your database.
 
