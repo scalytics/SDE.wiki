@@ -7,7 +7,7 @@ docker pull ghcr.io/databloom-ai/bde:main
 
 # Running the Image
 
-After it you need to run it using the command
+As soon as the image pull is done you can start BDE with ```docker run```:
 
 ```bash
 docker run -p 8888:8888 -v ${HOME}/.ivy2:/home/jovyan/.ivy2 ghcr.io/databloom-ai/bde:main
