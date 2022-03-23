@@ -43,8 +43,9 @@ The Notebook already comes with several example plans. To run them, please downl
 * To run k-means download US Census as "files/census.txt":
   *[US Census Income](https://archive.ics.uci.edu/ml/datasets/census+income)
 
-* To run SGD download HIGGS Dataset as "files/HIGGS.csv":
-  *[HIGGS Dataset](https://archive.ics.uci.edu/ml/datasets/HIGGS)
+* To run SGD download HIGGS Dataset as "files/HIGGS.csv": 
+
+* [HIGGS Dataset](https://archive.ics.uci.edu/ml/datasets/HIGGS)
 
 * To run TPCH Hybrid Query 3 perform the next commands:
 ```bash
