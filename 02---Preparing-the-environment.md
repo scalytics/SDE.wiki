@@ -57,4 +57,4 @@ docker run -it  -v "$(pwd)":/data ghcr.io/databloom-ai/tpch-docker:main -h
 * Then, Install Postgres and migrate the generated data to the database.
 * Remember to update the example plan setting configuration.setProperty("wayang.postgres.jdbc.url", YOUR_JDBC_CONNECTION) regarding to your database.
 
-please continue to "[Working with Jupyter Studio](https://github.com/databloom-ai/BDE/wiki/03---Inside-of-the-Jupyter)" page.
+please continue to "[Working with Jupyter Studio](https://github.com/databloom-ai/BDE/wiki/03---Working-with-Jupyter-Studio)" page.
