@@ -41,10 +41,10 @@ http://127.0.0.1:8888/lab?token={YOUR_TOKEN}
 The Notebook already comes with several example plans. To run them, please download the next files and place them in the folder named "files":
 
 * To run k-means download US Census as "files/census.txt":
-**[US Census Income](https://archive.ics.uci.edu/ml/datasets/census+income)
+  *[US Census Income](https://archive.ics.uci.edu/ml/datasets/census+income)
 
 * To run SGD download HIGGS Dataset as "files/HIGGS.csv":
-**[HIGGS Dataset](https://archive.ics.uci.edu/ml/datasets/HIGGS)
+  *[HIGGS Dataset](https://archive.ics.uci.edu/ml/datasets/HIGGS)
 
 * To run TPCH Hybrid Query 3 perform the next commands:
 ```bash
