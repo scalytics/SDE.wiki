@@ -39,13 +39,13 @@ http://127.0.0.1:8888/lab?token={YOUR_TOKEN}
 
 # Download files as you required
 
-The Notebook already comes with several example plans. To run them, please download the next files and place them in the folder named "files", it is your current folder `pwd`:
+The Notebook already comes with several example plans. To run them, you can download the files below and place them in your current folder `pwd` (this is the virtual folder "files"):
 
-* To run k-means download US Census as "files/census.txt": [US Census Income](https://archive.ics.uci.edu/ml/datasets/census+income)
+* To run k-means, download US Census as "census.txt" from here: [US Census Income](https://archive.ics.uci.edu/ml/datasets/census+income)
 
-* To run SGD download HIGGS Dataset as "files/HIGGS.csv": [HIGGS Dataset](https://archive.ics.uci.edu/ml/datasets/HIGGS)
+* To run SGD, download HIGGS Dataset and uncompress it as "HIGGS.csv" from here: [HIGGS Dataset](https://archive.ics.uci.edu/ml/datasets/HIGGS)
 
-* To run TPCH Hybrid Query 3 perform the next commands:
+* To run TPCH Hybrid Query 3 run the next commands:
 ```bash
 # Pull the image to generate the data
 docker pull ghcr.io/databloom-ai/tpch-docker:main
